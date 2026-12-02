@@ -1,0 +1,384 @@
+id_tagihan,id_sewa,jatuh_tempo,tanggal_bayar,nominal,status,sumber
+T0001,S001,2022-10-22,2022-10-21,4200000,lunas tepat waktu,sintetis
+T0002,S001,2023-01-22,2023-01-21,4200000,lunas tepat waktu,sintetis
+T0003,S002,2023-04-27,2023-04-24,4200000,lunas tepat waktu,sintetis
+T0004,S002,2023-07-27,2023-07-26,4200000,lunas tepat waktu,sintetis
+T0005,S002,2023-10-27,2023-11-11,4200000,lunas terlambat,sintetis
+T0006,S002,2024-01-27,2024-01-31,4200000,lunas terlambat,sintetis
+T0007,S003,2024-05-01,2024-04-30,4200000,lunas tepat waktu,sintetis
+T0008,S003,2024-08-01,2024-07-31,4200000,lunas tepat waktu,sintetis
+T0009,S003,2024-11-01,2024-10-31,4200000,lunas tepat waktu,sintetis
+T0010,S003,2025-02-01,2025-01-29,4200000,lunas tepat waktu,sintetis
+T0011,S003,2025-05-01,2025-04-29,4200000,lunas tepat waktu,sintetis
+T0012,S003,2025-08-01,2025-07-30,4200000,lunas tepat waktu,sintetis
+T0013,S003,2025-11-01,2025-11-01,4200000,lunas tepat waktu,sintetis
+T0014,S004,2026-02-16,2026-02-22,1500000,lunas terlambat,sintetis
+T0015,S004,2026-03-16,2026-03-15,1500000,lunas tepat waktu,sintetis
+T0016,S004,2026-04-16,2026-04-13,1500000,lunas tepat waktu,sintetis
+T0017,S004,2026-05-16,2026-05-13,1500000,lunas tepat waktu,sintetis
+T0018,S004,2026-06-16,2026-06-16,1500000,lunas tepat waktu,sintetis
+T0019,S004,2026-07-16,2026-07-14,1500000,lunas tepat waktu,sintetis
+T0020,S005,2026-08-20,2026-08-19,1500000,lunas tepat waktu,sintetis
+T0021,S005,2026-09-20,2026-09-20,1500000,lunas tepat waktu,sintetis
+T0022,S005,2026-10-20,2026-10-20,1500000,lunas tepat waktu,sintetis
+T0023,S006,2026-11-29,2026-11-28,4200000,lunas tepat waktu,sintetis
+T0024,S006,2027-02-28,,4200000,belum jatuh tempo,sintetis
+T0025,S007,2022-11-05,2022-11-03,1500000,lunas tepat waktu,sintetis
+T0026,S007,2022-12-05,2022-12-12,1500000,lunas terlambat,sintetis
+T0027,S007,2023-01-05,2023-01-03,1500000,lunas tepat waktu,sintetis
+T0028,S007,2023-02-05,2023-02-05,1500000,lunas tepat waktu,sintetis
+T0029,S007,2023-03-05,2023-04-02,1500000,lunas terlambat,sintetis
+T0030,S007,2023-04-05,2023-04-05,1500000,lunas tepat waktu,sintetis
+T0031,S007,2023-05-05,2023-05-03,1500000,lunas tepat waktu,sintetis
+T0032,S007,2023-06-05,2023-06-02,1500000,lunas tepat waktu,sintetis
+T0033,S007,2023-07-05,2023-07-03,1500000,lunas tepat waktu,sintetis
+T0034,S007,2023-08-05,2023-08-02,1500000,lunas tepat waktu,sintetis
+T0035,S007,2023-09-05,2023-09-02,1500000,lunas tepat waktu,sintetis
+T0036,S007,2023-10-05,2023-10-02,1500000,lunas tepat waktu,sintetis
+T0037,S007,2023-11-05,2023-11-06,1500000,lunas terlambat,sintetis
+T0038,S007,2023-12-05,2023-12-04,1500000,lunas tepat waktu,sintetis
+T0039,S007,2024-01-05,2024-01-03,1500000,lunas tepat waktu,sintetis
+T0040,S007,2024-02-05,2024-02-05,1500000,lunas tepat waktu,sintetis
+T0041,S007,2024-03-05,2024-03-05,1500000,lunas tepat waktu,sintetis
+T0042,S008,2024-04-20,2024-04-17,1500000,lunas tepat waktu,sintetis
+T0043,S008,2024-05-20,2024-05-19,1500000,lunas tepat waktu,sintetis
+T0044,S008,2024-06-20,2024-06-20,1500000,lunas tepat waktu,sintetis
+T0045,S008,2024-07-20,2024-07-21,1500000,lunas terlambat,sintetis
+T0046,S008,2024-08-20,2024-08-17,1500000,lunas tepat waktu,sintetis
+T0047,S009,2024-09-29,2024-09-26,1500000,lunas tepat waktu,sintetis
+T0048,S009,2024-10-29,2024-10-27,1500000,lunas tepat waktu,sintetis
+T0049,S009,2024-11-29,2024-11-27,1500000,lunas tepat waktu,sintetis
+T0050,S009,2024-12-29,2024-12-28,1500000,lunas tepat waktu,sintetis
+T0051,S010,2025-02-07,2025-02-08,1500000,lunas terlambat,sintetis
+T0052,S010,2025-03-07,2025-03-04,1500000,lunas tepat waktu,sintetis
+T0053,S010,2025-04-07,2025-04-04,1500000,lunas tepat waktu,sintetis
+T0054,S010,2025-05-07,2025-05-14,1500000,lunas terlambat,sintetis
+T0055,S010,2025-06-07,2025-06-05,1500000,lunas tepat waktu,sintetis
+T0056,S010,2025-07-07,2025-07-07,1500000,lunas tepat waktu,sintetis
+T0057,S010,2025-08-07,2025-08-07,1500000,lunas tepat waktu,sintetis
+T0058,S010,2025-09-07,2025-09-09,1500000,lunas terlambat,sintetis
+T0059,S010,2025-10-07,2025-10-07,1500000,lunas tepat waktu,sintetis
+T0060,S010,2025-11-07,2025-11-07,1500000,lunas tepat waktu,sintetis
+T0061,S011,2025-12-15,2025-12-15,1500000,lunas tepat waktu,sintetis
+T0062,S011,2026-01-15,2026-01-14,1500000,lunas tepat waktu,sintetis
+T0063,S011,2026-02-15,2026-02-12,1500000,lunas tepat waktu,sintetis
+T0064,S011,2026-03-15,2026-03-12,1500000,lunas tepat waktu,sintetis
+T0065,S011,2026-04-15,2026-04-12,1500000,lunas tepat waktu,sintetis
+T0066,S012,2026-05-27,2026-05-25,1500000,lunas tepat waktu,sintetis
+T0067,S012,2026-06-27,2026-06-24,1500000,lunas tepat waktu,sintetis
+T0068,S012,2026-07-27,2026-07-28,1500000,lunas terlambat,sintetis
+T0069,S012,2026-08-27,2026-08-25,1500000,lunas tepat waktu,sintetis
+T0070,S012,2026-09-27,2026-09-25,1500000,lunas tepat waktu,sintetis
+T0071,S012,2026-10-27,2026-10-24,1500000,lunas tepat waktu,sintetis
+T0072,S012,2026-11-27,2026-11-27,1500000,lunas tepat waktu,sintetis
+T0073,S012,2026-12-27,,1500000,belum jatuh tempo,sintetis
+T0074,S013,2022-11-02,2022-10-31,1500000,lunas tepat waktu,sintetis
+T0075,S013,2022-12-02,2022-12-04,1500000,lunas terlambat,sintetis
+T0076,S013,2023-01-02,2023-01-09,1500000,lunas terlambat,sintetis
+T0077,S013,2023-02-02,2023-02-02,1500000,lunas tepat waktu,sintetis
+T0078,S013,2023-03-02,2023-03-01,1500000,lunas tepat waktu,sintetis
+T0079,S014,2023-04-06,2023-04-04,1500000,lunas tepat waktu,sintetis
+T0080,S014,2023-05-06,2023-05-03,1500000,lunas tepat waktu,sintetis
+T0081,S014,2023-06-06,2023-06-03,1500000,lunas tepat waktu,sintetis
+T0082,S014,2023-07-06,2023-07-08,1500000,lunas terlambat,sintetis
+T0083,S014,2023-08-06,2023-08-06,1500000,lunas tepat waktu,sintetis
+T0084,S015,2023-09-15,2023-09-13,1500000,lunas tepat waktu,sintetis
+T0085,S016,2023-10-23,2023-10-23,1500000,lunas tepat waktu,sintetis
+T0086,S016,2023-11-23,2023-11-20,1500000,lunas tepat waktu,sintetis
+T0087,S016,2023-12-23,2023-12-26,1500000,lunas terlambat,sintetis
+T0088,S016,2024-01-23,2024-01-23,1500000,lunas tepat waktu,sintetis
+T0089,S016,2024-02-23,2024-02-22,1500000,lunas tepat waktu,sintetis
+T0090,S016,2024-03-23,2024-03-24,1500000,lunas terlambat,sintetis
+T0091,S016,2024-04-23,2024-04-26,1500000,lunas terlambat,sintetis
+T0092,S016,2024-05-23,2024-05-22,1500000,lunas tepat waktu,sintetis
+T0093,S016,2024-06-23,2024-06-23,1500000,lunas tepat waktu,sintetis
+T0094,S016,2024-07-23,2024-07-22,1500000,lunas tepat waktu,sintetis
+T0095,S017,2024-08-25,2024-09-05,1500000,lunas terlambat,sintetis
+T0096,S017,2024-09-25,2024-09-23,1500000,lunas tepat waktu,sintetis
+T0097,S017,2024-10-25,2024-10-25,1500000,lunas tepat waktu,sintetis
+T0098,S017,2024-11-25,2024-11-23,1500000,lunas tepat waktu,sintetis
+T0099,S018,2025-01-05,2025-01-04,1500000,lunas tepat waktu,sintetis
+T0100,S018,2025-02-05,2025-02-02,1500000,lunas tepat waktu,sintetis
+T0101,S018,2025-03-05,2025-03-04,1500000,lunas tepat waktu,sintetis
+T0102,S018,2025-04-05,2025-04-05,1500000,lunas tepat waktu,sintetis
+T0103,S018,2025-05-05,2025-05-04,1500000,lunas tepat waktu,sintetis
+T0104,S018,2025-06-05,2025-06-03,1500000,lunas tepat waktu,sintetis
+T0105,S018,2025-07-05,2025-07-05,1500000,lunas tepat waktu,sintetis
+T0106,S018,2025-08-05,2025-08-03,1500000,lunas tepat waktu,sintetis
+T0107,S018,2025-09-05,2025-09-04,1500000,lunas tepat waktu,sintetis
+T0108,S018,2025-10-05,2025-10-02,1500000,lunas tepat waktu,sintetis
+T0109,S018,2025-11-05,2025-11-03,1500000,lunas tepat waktu,sintetis
+T0110,S019,2025-12-11,2025-12-10,1500000,lunas tepat waktu,sintetis
+T0111,S019,2026-01-11,2026-01-11,1500000,lunas tepat waktu,sintetis
+T0112,S020,2026-02-20,2026-02-18,1500000,lunas tepat waktu,sintetis
+T0113,S020,2026-03-20,2026-03-19,1500000,lunas tepat waktu,sintetis
+T0114,S020,2026-04-20,2026-04-19,1500000,lunas tepat waktu,sintetis
+T0115,S020,2026-05-20,2026-05-18,1500000,lunas tepat waktu,sintetis
+T0116,S020,2026-06-20,2026-06-18,1500000,lunas tepat waktu,sintetis
+T0117,S020,2026-07-20,2026-07-18,1500000,lunas tepat waktu,sintetis
+T0118,S020,2026-08-20,2026-08-18,1500000,lunas tepat waktu,sintetis
+T0119,S020,2026-09-20,2026-10-17,1500000,lunas terlambat,sintetis
+T0120,S020,2026-10-20,2026-10-17,1500000,lunas tepat waktu,sintetis
+T0121,S021,2026-11-24,2026-11-29,1500000,lunas terlambat,sintetis
+T0122,S021,2026-12-24,,1500000,belum jatuh tempo,sintetis
+T0123,S022,2022-11-30,2022-12-05,1500000,lunas terlambat,sintetis
+T0124,S022,2022-12-31,2022-12-28,1500000,lunas tepat waktu,sintetis
+T0125,S022,2023-01-31,2023-02-03,1500000,lunas terlambat,sintetis
+T0126,S022,2023-02-28,2023-02-28,1500000,lunas tepat waktu,sintetis
+T0127,S022,2023-03-31,2023-03-29,1500000,lunas tepat waktu,sintetis
+T0128,S022,2023-04-30,2023-04-29,1500000,lunas tepat waktu,sintetis
+T0129,S022,2023-05-31,2023-05-28,1500000,lunas tepat waktu,sintetis
+T0130,S022,2023-06-30,2023-06-30,1500000,lunas tepat waktu,sintetis
+T0131,S022,2023-07-31,2023-07-31,1500000,lunas tepat waktu,sintetis
+T0132,S022,2023-08-31,2023-09-05,1500000,lunas terlambat,sintetis
+T0133,S022,2023-09-30,2023-09-30,1500000,lunas tepat waktu,sintetis
+T0134,S022,2023-10-31,2023-10-28,1500000,lunas tepat waktu,sintetis
+T0135,S022,2023-11-30,2023-11-30,1500000,lunas tepat waktu,sintetis
+T0136,S022,2023-12-31,2023-12-31,1500000,lunas tepat waktu,sintetis
+T0137,S022,2024-01-31,2024-01-30,1500000,lunas tepat waktu,sintetis
+T0138,S022,2024-02-29,2024-02-27,1500000,lunas tepat waktu,sintetis
+T0139,S022,2024-03-31,2024-03-30,1500000,lunas tepat waktu,sintetis
+T0140,S022,2024-04-30,2024-04-30,1500000,lunas tepat waktu,sintetis
+T0141,S022,2024-05-31,2024-05-31,1500000,lunas tepat waktu,sintetis
+T0142,S022,2024-06-30,2024-06-27,1500000,lunas tepat waktu,sintetis
+T0143,S022,2024-07-31,2024-07-28,1500000,lunas tepat waktu,sintetis
+T0144,S022,2024-08-31,2024-09-19,1500000,lunas terlambat,sintetis
+T0145,S022,2024-09-30,2024-09-27,1500000,lunas tepat waktu,sintetis
+T0146,S022,2024-10-31,2024-10-28,1500000,lunas tepat waktu,sintetis
+T0147,S022,2024-11-30,2024-11-28,1500000,lunas tepat waktu,sintetis
+T0148,S022,2024-12-31,2024-12-28,1500000,lunas tepat waktu,sintetis
+T0149,S022,2025-01-31,2025-01-29,1500000,lunas tepat waktu,sintetis
+T0150,S022,2025-02-28,2025-02-25,1500000,lunas tepat waktu,sintetis
+T0151,S022,2025-03-31,2025-03-29,1500000,lunas tepat waktu,sintetis
+T0152,S022,2025-04-30,2025-04-29,1500000,lunas tepat waktu,sintetis
+T0153,S022,2025-05-31,2025-05-29,1500000,lunas tepat waktu,sintetis
+T0154,S022,2025-06-30,2025-06-27,1500000,lunas tepat waktu,sintetis
+T0155,S022,2025-07-31,2025-07-29,1500000,lunas tepat waktu,sintetis
+T0156,S022,2025-08-31,2025-09-01,1500000,lunas terlambat,sintetis
+T0157,S022,2025-09-30,2025-09-29,1500000,lunas tepat waktu,sintetis
+T0158,S022,2025-10-31,2025-10-31,1500000,lunas tepat waktu,sintetis
+T0159,S022,2025-11-30,2025-11-28,1500000,lunas tepat waktu,sintetis
+T0160,S022,2025-12-31,2025-12-29,1500000,lunas tepat waktu,sintetis
+T0161,S022,2026-01-31,2026-01-30,1500000,lunas tepat waktu,sintetis
+T0162,S023,2026-03-05,2026-03-02,1500000,lunas tepat waktu,sintetis
+T0163,S023,2026-04-05,2026-04-02,1500000,lunas tepat waktu,sintetis
+T0164,S023,2026-05-05,2026-05-05,1500000,lunas tepat waktu,sintetis
+T0165,S023,2026-06-05,2026-06-02,1500000,lunas tepat waktu,sintetis
+T0166,S023,2026-07-05,2026-07-04,1500000,lunas tepat waktu,sintetis
+T0167,S023,2026-08-05,2026-08-05,1500000,lunas tepat waktu,sintetis
+T0168,S024,2026-09-15,2026-09-14,1500000,lunas tepat waktu,sintetis
+T0169,S024,2026-10-15,2026-10-15,1500000,lunas tepat waktu,sintetis
+T0170,S024,2026-11-15,2026-11-15,1500000,lunas tepat waktu,sintetis
+T0171,S024,2026-12-15,,1500000,belum jatuh tempo,sintetis
+T0172,S025,2022-11-23,2022-11-21,1500000,lunas tepat waktu,sintetis
+T0173,S025,2022-12-23,2022-12-21,1500000,lunas tepat waktu,sintetis
+T0174,S025,2023-01-23,2023-01-22,1500000,lunas tepat waktu,sintetis
+T0175,S025,2023-02-23,2023-02-22,1500000,lunas tepat waktu,sintetis
+T0176,S025,2023-03-23,2023-03-22,1500000,lunas tepat waktu,sintetis
+T0177,S025,2023-04-23,2023-04-23,1500000,lunas tepat waktu,sintetis
+T0178,S025,2023-05-23,2023-05-22,1500000,lunas tepat waktu,sintetis
+T0179,S026,2023-07-08,2023-07-07,4200000,lunas tepat waktu,sintetis
+T0180,S026,2023-10-08,2023-10-06,4200000,lunas tepat waktu,sintetis
+T0181,S026,2024-01-08,2024-01-08,4200000,lunas tepat waktu,sintetis
+T0182,S026,2024-04-08,2024-04-07,4200000,lunas tepat waktu,sintetis
+T0183,S027,2024-07-23,2024-07-22,4200000,lunas tepat waktu,sintetis
+T0184,S028,2024-11-05,2024-11-02,1500000,lunas tepat waktu,sintetis
+T0185,S028,2024-12-05,2024-12-03,1500000,lunas tepat waktu,sintetis
+T0186,S028,2025-01-05,2025-01-02,1500000,lunas tepat waktu,sintetis
+T0187,S028,2025-02-05,2025-02-03,1500000,lunas tepat waktu,sintetis
+T0188,S029,2025-03-22,2025-03-19,4200000,lunas tepat waktu,sintetis
+T0189,S029,2025-06-22,2025-06-27,4200000,lunas terlambat,sintetis
+T0190,S029,2025-09-22,2025-09-22,4200000,lunas tepat waktu,sintetis
+T0191,S029,2025-12-22,2025-12-20,4200000,lunas tepat waktu,sintetis
+T0192,S029,2026-03-22,2026-03-25,4200000,lunas terlambat,sintetis
+T0193,S029,2026-06-22,2026-06-26,4200000,lunas terlambat,sintetis
+T0194,S029,2026-09-22,2026-09-19,4200000,lunas tepat waktu,sintetis
+T0195,S029,2026-12-22,,4200000,belum jatuh tempo,sintetis
+T0196,S030,2022-11-02,2022-11-08,4200000,lunas terlambat,sintetis
+T0197,S031,2023-02-07,2023-02-04,4200000,lunas tepat waktu,sintetis
+T0198,S032,2023-05-13,2023-05-10,1500000,lunas tepat waktu,sintetis
+T0199,S032,2023-06-13,2023-07-12,1500000,lunas terlambat,sintetis
+T0200,S032,2023-07-13,2023-07-10,1500000,lunas tepat waktu,sintetis
+T0201,S032,2023-08-13,2023-08-11,1500000,lunas tepat waktu,sintetis
+T0202,S032,2023-09-13,2023-09-13,1500000,lunas tepat waktu,sintetis
+T0203,S033,2023-10-19,2023-10-19,1500000,lunas tepat waktu,sintetis
+T0204,S033,2023-11-19,2023-11-19,1500000,lunas tepat waktu,sintetis
+T0205,S034,2023-12-26,2023-12-26,1500000,lunas tepat waktu,sintetis
+T0206,S034,2024-01-26,2024-01-23,1500000,lunas tepat waktu,sintetis
+T0207,S035,2024-03-05,2024-03-05,4200000,lunas tepat waktu,sintetis
+T0208,S035,2024-06-05,2024-06-05,4200000,lunas tepat waktu,sintetis
+T0209,S036,2024-09-08,2024-09-08,4200000,lunas tepat waktu,sintetis
+T0210,S036,2024-12-08,2024-12-07,4200000,lunas tepat waktu,sintetis
+T0211,S036,2025-03-08,2025-03-08,4200000,lunas tepat waktu,sintetis
+T0212,S037,2025-06-26,2025-06-23,1500000,lunas tepat waktu,sintetis
+T0213,S037,2025-07-26,2025-07-26,1500000,lunas tepat waktu,sintetis
+T0214,S037,2025-08-26,2025-08-24,1500000,lunas tepat waktu,sintetis
+T0215,S037,2025-09-26,2025-09-26,1500000,lunas tepat waktu,sintetis
+T0216,S037,2025-10-26,2025-10-23,1500000,lunas tepat waktu,sintetis
+T0217,S037,2025-11-26,2025-11-24,1500000,lunas tepat waktu,sintetis
+T0218,S037,2025-12-26,2025-12-30,1500000,lunas terlambat,sintetis
+T0219,S037,2026-01-26,2026-01-30,1500000,lunas terlambat,sintetis
+T0220,S037,2026-02-26,2026-02-24,1500000,lunas tepat waktu,sintetis
+T0221,S037,2026-03-26,2026-03-25,1500000,lunas tepat waktu,sintetis
+T0222,S037,2026-04-26,2026-04-26,1500000,lunas tepat waktu,sintetis
+T0223,S038,2026-06-01,2026-06-12,1500000,lunas terlambat,sintetis
+T0224,S038,2026-07-01,2026-06-28,1500000,lunas tepat waktu,sintetis
+T0225,S038,2026-08-01,2026-07-30,1500000,lunas tepat waktu,sintetis
+T0226,S038,2026-09-01,2026-08-31,1500000,lunas tepat waktu,sintetis
+T0227,S038,2026-10-01,2026-09-30,1500000,lunas tepat waktu,sintetis
+T0228,S039,2026-11-11,2026-11-11,1500000,lunas tepat waktu,sintetis
+T0229,S039,2026-12-11,,1500000,belum jatuh tempo,sintetis
+T0230,S040,2022-11-07,2022-11-05,4200000,lunas tepat waktu,sintetis
+T0231,S040,2023-02-07,2023-02-06,4200000,lunas tepat waktu,sintetis
+T0232,S040,2023-05-07,2023-05-07,4200000,lunas tepat waktu,sintetis
+T0233,S041,2023-08-09,2023-08-16,1500000,lunas terlambat,sintetis
+T0234,S041,2023-09-09,2023-09-09,1500000,lunas tepat waktu,sintetis
+T0235,S041,2023-10-09,2023-10-15,1500000,lunas terlambat,sintetis
+T0236,S041,2023-11-09,2023-11-09,1500000,lunas tepat waktu,sintetis
+T0237,S041,2023-12-09,2023-12-10,1500000,lunas terlambat,sintetis
+T0238,S042,2024-01-19,2024-01-18,1500000,lunas tepat waktu,sintetis
+T0239,S042,2024-02-19,2024-02-29,1500000,lunas terlambat,sintetis
+T0240,S042,2024-03-19,2024-03-16,1500000,lunas tepat waktu,sintetis
+T0241,S042,2024-04-19,2024-04-16,1500000,lunas tepat waktu,sintetis
+T0242,S042,2024-05-19,2024-05-18,1500000,lunas tepat waktu,sintetis
+T0243,S042,2024-06-19,2024-06-20,1500000,lunas terlambat,sintetis
+T0244,S042,2024-07-19,2024-07-16,1500000,lunas tepat waktu,sintetis
+T0245,S042,2024-08-19,2024-08-18,1500000,lunas tepat waktu,sintetis
+T0246,S042,2024-09-19,2024-09-17,1500000,lunas tepat waktu,sintetis
+T0247,S042,2024-10-19,2024-10-17,1500000,lunas tepat waktu,sintetis
+T0248,S042,2024-11-19,2024-11-16,1500000,lunas tepat waktu,sintetis
+T0249,S042,2024-12-19,2024-12-19,1500000,lunas tepat waktu,sintetis
+T0250,S042,2025-01-19,2025-01-17,1500000,lunas tepat waktu,sintetis
+T0251,S042,2025-02-19,2025-02-17,1500000,lunas tepat waktu,sintetis
+T0252,S042,2025-03-19,2025-03-18,1500000,lunas tepat waktu,sintetis
+T0253,S042,2025-04-19,2025-04-16,1500000,lunas tepat waktu,sintetis
+T0254,S042,2025-05-19,2025-05-23,1500000,lunas terlambat,sintetis
+T0255,S042,2025-06-19,2025-06-25,1500000,lunas terlambat,sintetis
+T0256,S042,2025-07-19,2025-07-16,1500000,lunas tepat waktu,sintetis
+T0257,S042,2025-08-19,2025-08-18,1500000,lunas tepat waktu,sintetis
+T0258,S042,2025-09-19,2025-10-06,1500000,lunas terlambat,sintetis
+T0259,S042,2025-10-19,2025-10-19,1500000,lunas tepat waktu,sintetis
+T0260,S042,2025-11-19,2025-11-19,1500000,lunas tepat waktu,sintetis
+T0261,S042,2025-12-19,2025-12-17,1500000,lunas tepat waktu,sintetis
+T0262,S042,2026-01-19,2026-02-11,1500000,lunas terlambat,sintetis
+T0263,S042,2026-02-19,2026-02-19,1500000,lunas tepat waktu,sintetis
+T0264,S042,2026-03-19,2026-03-18,1500000,lunas tepat waktu,sintetis
+T0265,S042,2026-04-19,2026-05-06,1500000,lunas terlambat,sintetis
+T0266,S043,2026-06-02,2026-06-02,4200000,lunas tepat waktu,sintetis
+T0267,S043,2026-09-02,2026-08-30,4200000,lunas tepat waktu,sintetis
+T0268,S043,2026-12-02,,4200000,belum jatuh tempo,sintetis
+T0269,S044,2022-11-30,2022-11-29,1500000,lunas tepat waktu,sintetis
+T0270,S044,2022-12-31,2022-12-31,1500000,lunas tepat waktu,sintetis
+T0271,S044,2023-01-31,2023-01-28,1500000,lunas tepat waktu,sintetis
+T0272,S044,2023-02-28,2023-02-27,1500000,lunas tepat waktu,sintetis
+T0273,S044,2023-03-31,2023-03-30,1500000,lunas tepat waktu,sintetis
+T0274,S044,2023-04-30,2023-04-28,1500000,lunas tepat waktu,sintetis
+T0275,S044,2023-05-31,2023-05-30,1500000,lunas tepat waktu,sintetis
+T0276,S044,2023-06-30,2023-07-02,1500000,lunas terlambat,sintetis
+T0277,S044,2023-07-31,2023-07-31,1500000,lunas tepat waktu,sintetis
+T0278,S044,2023-08-31,2023-09-03,1500000,lunas terlambat,sintetis
+T0279,S044,2023-09-30,2023-09-27,1500000,lunas tepat waktu,sintetis
+T0280,S045,2023-11-11,2023-11-14,4200000,lunas terlambat,sintetis
+T0281,S045,2024-02-11,2024-02-22,4200000,lunas terlambat,sintetis
+T0282,S046,2024-05-19,2024-05-21,4200000,lunas terlambat,sintetis
+T0283,S046,2024-08-19,2024-08-18,4200000,lunas tepat waktu,sintetis
+T0284,S046,2024-11-19,2024-11-19,4200000,lunas tepat waktu,sintetis
+T0285,S046,2025-02-19,2025-02-17,4200000,lunas tepat waktu,sintetis
+T0286,S047,2025-06-01,2025-06-01,1500000,lunas tepat waktu,sintetis
+T0287,S047,2025-07-01,2025-06-30,1500000,lunas tepat waktu,sintetis
+T0288,S047,2025-08-01,2025-07-31,1500000,lunas tepat waktu,sintetis
+T0289,S047,2025-09-01,2025-09-01,1500000,lunas tepat waktu,sintetis
+T0290,S047,2025-10-01,2025-10-08,1500000,lunas terlambat,sintetis
+T0291,S047,2025-11-01,2025-10-31,1500000,lunas tepat waktu,sintetis
+T0292,S047,2025-12-01,2025-11-30,1500000,lunas tepat waktu,sintetis
+T0293,S047,2026-01-01,2025-12-31,1500000,lunas tepat waktu,sintetis
+T0294,S047,2026-02-01,2026-01-29,1500000,lunas tepat waktu,sintetis
+T0295,S047,2026-03-01,2026-03-08,1500000,lunas terlambat,sintetis
+T0296,S047,2026-04-01,2026-03-30,1500000,lunas tepat waktu,sintetis
+T0297,S047,2026-05-01,2026-04-28,1500000,lunas tepat waktu,sintetis
+T0298,S048,2026-06-14,2026-06-12,4200000,lunas tepat waktu,sintetis
+T0299,S048,2026-09-14,2026-09-12,4200000,lunas tepat waktu,sintetis
+T0300,S048,2026-12-14,,4200000,belum jatuh tempo,sintetis
+T0301,S049,2022-10-25,2022-10-25,4200000,lunas tepat waktu,sintetis
+T0302,S049,2023-01-25,2023-01-29,4200000,lunas terlambat,sintetis
+T0303,S049,2023-04-25,2023-04-25,4200000,lunas tepat waktu,sintetis
+T0304,S050,2023-08-10,2023-08-09,4200000,lunas tepat waktu,sintetis
+T0305,S050,2023-11-10,2023-11-09,4200000,lunas tepat waktu,sintetis
+T0306,S051,2024-02-15,2024-02-15,1500000,lunas tepat waktu,sintetis
+T0307,S051,2024-03-15,2024-03-12,1500000,lunas tepat waktu,sintetis
+T0308,S051,2024-04-15,2024-04-12,1500000,lunas tepat waktu,sintetis
+T0309,S052,2024-05-17,2024-05-15,1500000,lunas tepat waktu,sintetis
+T0310,S052,2024-06-17,2024-06-16,1500000,lunas tepat waktu,sintetis
+T0311,S052,2024-07-17,2024-07-17,1500000,lunas tepat waktu,sintetis
+T0312,S052,2024-08-17,2024-08-17,1500000,lunas tepat waktu,sintetis
+T0313,S053,2024-09-26,2024-09-25,1500000,lunas tepat waktu,sintetis
+T0314,S053,2024-10-26,2024-10-25,1500000,lunas tepat waktu,sintetis
+T0315,S053,2024-11-26,2024-11-24,1500000,lunas tepat waktu,sintetis
+T0316,S053,2024-12-26,2024-12-26,1500000,lunas tepat waktu,sintetis
+T0317,S053,2025-01-26,2025-01-23,1500000,lunas tepat waktu,sintetis
+T0318,S054,2025-03-07,2025-03-04,1500000,lunas tepat waktu,sintetis
+T0319,S055,2025-04-20,2025-04-20,1500000,lunas tepat waktu,sintetis
+T0320,S055,2025-05-20,2025-05-17,1500000,lunas tepat waktu,sintetis
+T0321,S055,2025-06-20,2025-06-19,1500000,lunas tepat waktu,sintetis
+T0322,S055,2025-07-20,2025-07-19,1500000,lunas tepat waktu,sintetis
+T0323,S056,2025-08-24,2025-08-23,1500000,lunas tepat waktu,sintetis
+T0324,S056,2025-09-24,2025-09-22,1500000,lunas tepat waktu,sintetis
+T0325,S056,2025-10-24,2025-10-29,1500000,lunas terlambat,sintetis
+T0326,S056,2025-11-24,2025-11-21,1500000,lunas tepat waktu,sintetis
+T0327,S057,2025-12-28,2025-12-25,1500000,lunas tepat waktu,sintetis
+T0328,S058,2026-02-02,2026-02-02,1500000,lunas tepat waktu,sintetis
+T0329,S058,2026-03-02,2026-03-01,1500000,lunas tepat waktu,sintetis
+T0330,S058,2026-04-02,2026-04-01,1500000,lunas tepat waktu,sintetis
+T0331,S058,2026-05-02,2026-04-29,1500000,lunas tepat waktu,sintetis
+T0332,S058,2026-06-02,2026-06-04,1500000,lunas terlambat,sintetis
+T0333,S058,2026-07-02,2026-06-29,1500000,lunas tepat waktu,sintetis
+T0334,S058,2026-08-02,2026-08-01,1500000,lunas tepat waktu,sintetis
+T0335,S059,2026-09-10,2026-09-10,1500000,lunas tepat waktu,sintetis
+T0336,S059,2026-10-10,2026-10-08,1500000,lunas tepat waktu,sintetis
+T0337,S059,2026-11-10,2026-11-07,1500000,lunas tepat waktu,sintetis
+T0338,S059,2026-12-10,,1500000,belum jatuh tempo,sintetis
+T0339,S060,2022-11-13,2022-11-19,1500000,lunas terlambat,sintetis
+T0340,S060,2022-12-13,2022-12-13,1500000,lunas tepat waktu,sintetis
+T0341,S060,2023-01-13,2023-01-12,1500000,lunas tepat waktu,sintetis
+T0342,S060,2023-02-13,2023-02-19,1500000,lunas terlambat,sintetis
+T0343,S060,2023-03-13,2023-03-13,1500000,lunas tepat waktu,sintetis
+T0344,S060,2023-04-13,2023-04-13,1500000,lunas tepat waktu,sintetis
+T0345,S061,2023-05-19,2023-05-16,1500000,lunas tepat waktu,sintetis
+T0346,S061,2023-06-19,2023-06-16,1500000,lunas tepat waktu,sintetis
+T0347,S061,2023-07-19,2023-07-19,1500000,lunas tepat waktu,sintetis
+T0348,S061,2023-08-19,2023-08-18,1500000,lunas tepat waktu,sintetis
+T0349,S062,2023-09-25,2023-09-22,1500000,lunas tepat waktu,sintetis
+T0350,S062,2023-10-25,2023-10-25,1500000,lunas tepat waktu,sintetis
+T0351,S062,2023-11-25,2023-11-22,1500000,lunas tepat waktu,sintetis
+T0352,S062,2023-12-25,2023-12-23,1500000,lunas tepat waktu,sintetis
+T0353,S062,2024-01-25,2024-01-25,1500000,lunas tepat waktu,sintetis
+T0354,S062,2024-02-25,2024-02-22,1500000,lunas tepat waktu,sintetis
+T0355,S062,2024-03-25,2024-03-24,1500000,lunas tepat waktu,sintetis
+T0356,S062,2024-04-25,2024-05-05,1500000,lunas terlambat,sintetis
+T0357,S062,2024-05-25,2024-05-23,1500000,lunas tepat waktu,sintetis
+T0358,S062,2024-06-25,2024-06-25,1500000,lunas tepat waktu,sintetis
+T0359,S062,2024-07-25,2024-08-18,1500000,lunas terlambat,sintetis
+T0360,S063,2024-08-29,2024-08-28,1500000,lunas tepat waktu,sintetis
+T0361,S063,2024-09-29,2024-10-03,1500000,lunas terlambat,sintetis
+T0362,S063,2024-10-29,2024-10-28,1500000,lunas tepat waktu,sintetis
+T0363,S063,2024-11-29,2024-11-26,1500000,lunas tepat waktu,sintetis
+T0364,S063,2024-12-29,2024-12-28,1500000,lunas tepat waktu,sintetis
+T0365,S063,2025-01-29,2025-01-26,1500000,lunas tepat waktu,sintetis
+T0366,S063,2025-02-28,2025-02-28,1500000,lunas tepat waktu,sintetis
+T0367,S063,2025-03-29,2025-03-27,1500000,lunas tepat waktu,sintetis
+T0368,S063,2025-04-29,2025-04-27,1500000,lunas tepat waktu,sintetis
+T0369,S063,2025-05-29,2025-06-01,1500000,lunas terlambat,sintetis
+T0370,S063,2025-06-29,2025-07-05,1500000,lunas terlambat,sintetis
+T0371,S063,2025-07-29,2025-07-27,1500000,lunas tepat waktu,sintetis
+T0372,S064,2025-09-02,2025-09-05,1500000,lunas terlambat,sintetis
+T0373,S065,2025-10-17,2025-10-16,1500000,lunas tepat waktu,sintetis
+T0374,S065,2025-11-17,2025-11-14,1500000,lunas tepat waktu,sintetis
+T0375,S065,2025-12-17,2025-12-17,1500000,lunas tepat waktu,sintetis
+T0376,S066,2026-01-26,2026-01-25,1500000,lunas tepat waktu,sintetis
+T0377,S066,2026-02-26,2026-02-24,1500000,lunas tepat waktu,sintetis
+T0378,S066,2026-03-26,2026-03-26,1500000,lunas tepat waktu,sintetis
+T0379,S066,2026-04-26,2026-04-24,1500000,lunas tepat waktu,sintetis
+T0380,S066,2026-05-26,2026-05-25,1500000,lunas tepat waktu,sintetis
+T0381,S066,2026-06-26,2026-06-23,1500000,lunas tepat waktu,sintetis
+T0382,S066,2026-07-26,2026-07-23,1500000,lunas tepat waktu,sintetis
+T0383,S067,2026-08-29,2026-09-03,4200000,lunas terlambat,sintetis
