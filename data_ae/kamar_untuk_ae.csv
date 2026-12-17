@@ -1,0 +1,11 @@
+nomor_kamar,tipe,tarif_bulanan,tarif_per_3_bulan,status,status_per_tanggal,sumber_tarif,sumber_status
+1,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+2,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+3,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+4,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+5,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+6,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+7,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+8,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+9,standar,1500000,4200000,Terisi,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)
+10,standar,1500000,4200000,Tersedia,2026-12-02,asli (pengelola),sintetis (contoh; status live harus dari database aplikasi)

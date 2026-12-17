@@ -1,0 +1,102 @@
+[
+  {
+    "nomor_kamar": 1,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 2,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 3,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 4,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 5,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 6,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 7,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 8,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 9,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Terisi",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  },
+  {
+    "nomor_kamar": 10,
+    "tipe": "standar",
+    "tarif_bulanan": 1500000,
+    "tarif_per_3_bulan": 4200000,
+    "status": "Tersedia",
+    "status_per_tanggal": "2026-12-02",
+    "sumber_tarif": "asli (pengelola)",
+    "sumber_status": "sintetis (contoh; status live harus dari database aplikasi)"
+  }
+]

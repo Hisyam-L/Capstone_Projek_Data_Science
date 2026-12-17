@@ -1,0 +1,24 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Test & notebook
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Rahasia
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data asli dari pemilik kos (kalau nanti ada)
+data_asli/
