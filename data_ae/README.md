@@ -13,6 +13,8 @@
 | `sumber_tarif` | string | Asal data tarif |
 | `sumber_status` | string | Asal data status |
 
+`kamus_data.csv` adalah kamus data seluruh dataset DS (nama kolom, tipe, arti, contoh nilai). Versi baca: `docs/05_kamus_data.md`.
+
 ## Cara pakai
 
 - **Tarif** boleh masuk knowledge base RAG (berasal dari pengelola).

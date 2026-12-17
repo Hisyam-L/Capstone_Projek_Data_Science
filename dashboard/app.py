@@ -14,9 +14,11 @@ import streamlit as st
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import metrics as m  # noqa: E402
+import risiko  # noqa: E402
 
 ROOT = HERE.parent
 NAMA = ["kamar", "sewa", "pembayaran"]
+MODEL_RISIKO = ROOT / "models" / "model_risiko_telat.joblib"
 WARNA = "#2a6f97"
 st.set_page_config(page_title="Analitik Kost Krisna Aji", page_icon="🏠", layout="wide")
 sns.set_theme(style="whitegrid")
@@ -37,6 +39,12 @@ def rahasia(nama):
 def dari_database(url):
     import db
     return db.muat(url)
+
+
+@st.cache_resource
+def muat_model():
+    import joblib
+    return joblib.load(MODEL_RISIKO) if MODEL_RISIKO.exists() else None
 
 
 def gambar(fig):
@@ -140,7 +148,8 @@ c[0].metric(f"Status sewa per {akhir:%d-%m-%Y}", f"{r['terisi']} terisi / {r['te
 c[1].metric("Dibayar tepat waktu", "-" if r["tepat_waktu"] is None else f"{r['tepat_waktu']:.1f}%")
 c[2].metric("Median kamar kosong", "-" if r["median_kosong"] is None else f"{r['median_kosong']:.0f} hari")
 
-t1, t2, t3, t4, t5 = st.tabs(["Okupansi", "Keuangan", "Kamar kosong", "Kanal Promosi", "Rekomendasi"])
+t1, t2, t3, t4, t5, t6 = st.tabs(["Okupansi", "Keuangan", "Kamar kosong", "Kanal Promosi", "Rekomendasi",
+                                  "Risiko Telat Bayar"])
 
 with t1:
     ob = m.okupansi_bulanan(sf, len(kf), awal, akhir)
@@ -214,3 +223,31 @@ with t5:
         saran.append(f"Kanal dengan penyewa baru terbanyak: {g.index[-1]} ({g.iloc[-1]} dari {len(baru)}). Pertimbangkan menambah usaha di kanal ini.")
     for x in saran or ["Tidak ada hal mendesak pada periode ini."]:
         st.markdown(f"- {x}")
+
+with t6:
+    st.caption("Perkiraan tagihan yang berpotensi dibayar terlambat, dari model machine learning "
+               "(`scripts/latih_model.py`). Hanya untuk memprioritaskan pengingat, bukan untuk menuduh atau menolak penyewa.")
+    paket = muat_model()
+    if paket is None:
+        st.info("Model belum tersedia. Jalankan `python scripts/latih_model.py` lalu muat ulang halaman.")
+    else:
+        hari = st.slider("Tagihan yang jatuh tempo dalam (hari ke depan)", 7, 60, 30, key="hari_risiko")
+        fitur = risiko.bangun_fitur(data, akhir)
+        fitur = fitur[fitur.id_sewa.isin(sf.id_sewa)]
+        hasil = risiko.skor(paket["model"], fitur, akhir, akhir + pd.Timedelta(days=hari), paket["ambang"])
+        if hasil.empty:
+            st.info(f"Tidak ada tagihan belum dibayar yang jatuh tempo dalam {hari} hari setelah {akhir:%d-%m-%Y}.")
+        else:
+            c = st.columns(2)
+            c[0].metric("Tagihan mendatang", len(hasil))
+            c[1].metric("Ditandai risiko tinggi", int((hasil.risiko == "Tinggi").sum()))
+            tampil = hasil[["nomor_kamar", "id_sewa", "jatuh_tempo", "telat_sebelumnya", "peluang_telat", "risiko"]].copy()
+            tampil["jatuh_tempo"] = tampil.jatuh_tempo.dt.date
+            tampil["peluang_telat"] = (100 * tampil.peluang_telat).round(0).astype(int)
+            st.dataframe(tampil.rename(columns={"nomor_kamar": "Kamar", "id_sewa": "ID sewa", "jatuh_tempo": "Jatuh tempo",
+                                                "telat_sebelumnya": "Telat sebelumnya (kali)",
+                                                "peluang_telat": "Peluang telat (%)", "risiko": "Risiko"}),
+                         hide_index=True)
+        st.warning(f"Model terpilih: {paket['nama']}. Dilatih dari data sintetis dan belum terbukti lebih baik daripada "
+                   "menebak acak pada data uji (lihat `docs/06_model_prediksi_risiko_telat.md`). "
+                   "Latih ulang dengan data asli sebelum dipakai untuk keputusan.")

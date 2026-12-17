@@ -13,8 +13,13 @@ Analisis data operasional dan dashboard bisnis untuk Kost Krisna Aji.
 | `kamar.csv`, `sewa.csv`, `pembayaran.csv` | Dataset sumber |
 | `buat_data_sintetis.py` | Generator data sintetis |
 | `notebook_data_science_kost_krisna_aji.ipynb` | Assessment, EDA, feature engineering, preprocessing |
+| `notebook_model_prediksi_risiko_telat.ipynb` | Pelabelan, feature engineering, split data, pelatihan dan evaluasi model risiko telat bayar |
 | `scripts/clean_data.py` | Cleaning yang dapat dijalankan ulang (hasil sama dengan notebook) |
-| `scripts/export_ae.py`, `data_ae/` | Ekspor data untuk tim AI Engineer + cara pakai |
+| `scripts/export_ae.py`, `data_ae/` | Ekspor data untuk tim AI Engineer + cara pakai + `kamus_data.csv` |
+| `scripts/buat_kamus_data.py` | Membuat kamus data (`docs/05_kamus_data.md`) dan memeriksa semua kolom sudah dijelaskan |
+| `scripts/latih_model.py`, `dashboard/risiko.py` | Label, fitur, split, dan pelatihan model risiko telat bayar |
+| `data_model/` | `train.csv` (80%) dan `test.csv` (20%) tagihan berlabel |
+| `models/` | Model terlatih (`.joblib`) dan metriknya (`metrik_model.json`) |
 | `dashboard/` | Dashboard Streamlit |
 | `docs/` | Pertanyaan bisnis, kualitas data, laporan EDA + rekomendasi, hasil pengujian |
 | `tests/` | Pengujian otomatis |
@@ -35,7 +40,25 @@ Perintah lain:
 ```bash
 python scripts/clean_data.py
 python scripts/export_ae.py --per 2026-12-02
+python scripts/buat_kamus_data.py
+python scripts/latih_model.py     # latih ulang model + tulis docs/06_model_prediksi_risiko_telat.md
 pip install -r requirements-dev.txt && python -m pytest tests -v
+```
+
+## Model prediksi risiko telat bayar
+
+Memperkirakan tagihan mana yang kemungkinan dibayar terlambat (label `telat`), ditampilkan di tab **Risiko Telat Bayar** pada dashboard.
+Detail lengkap, tabel perbandingan model, dan keterbatasan ada di [`docs/06_model_prediksi_risiko_telat.md`](docs/06_model_prediksi_risiko_telat.md);
+definisi kolom ada di [`docs/05_kamus_data.md`](docs/05_kamus_data.md).
+
+- **Data**: satu baris per tagihan. Data dibagi 80/20 (stratified menurut label dan per penyewa) menjadi `data_model/train.csv` dan `data_model/test.csv`.
+- **Fitur**: hanya informasi yang sudah diketahui saat jatuh tempo (paket, urutan tagihan, lama tinggal, kanal promosi, bulan, riwayat bayar sebelumnya).
+- **Anti kebocoran data**: riwayat bayar dibatasi sampai tanggal jatuh tempo, scaler/encoder hanya belajar dari data latih, penyewa yang sama tidak ada di train dan test.
+- **Model**: Baseline, Logistic Regression, dan Random Forest dibandingkan dengan metrik yang sama (F1, precision, recall, PR-AUC, ROC-AUC). Pemilihan lewat validasi silang pada data latih.
+- **Hasil saat ini**: pada data sintetis, model **belum terbukti** lebih baik daripada menebak acak pada data uji. Gunakan hanya sebagai pengingat tambahan dan latih ulang dengan data asli.
+
+```bash
+python scripts/latih_model.py --input folder_data_asli --per 2026-12-02
 ```
 
 ## Format CSV untuk fitur unggah

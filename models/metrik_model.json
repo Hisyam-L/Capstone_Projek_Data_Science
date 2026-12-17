@@ -1,0 +1,70 @@
+{
+  "model_terpilih": "Logistic Regression",
+  "ambang": 0.5,
+  "per": "2026-12-02",
+  "info": {
+    "dibuat": "17-12-2026",
+    "per": "2026-12-02",
+    "n_total": 374,
+    "n_train": 297,
+    "n_test": 77,
+    "n_telat": 62,
+    "n_telat_test": 14,
+    "prevalensi": 0.1657754010695187,
+    "prevalensi_train": 0.16161616161616163,
+    "prevalensi_test": 0.18181818181818182
+  },
+  "validasi_silang": {
+    "Baseline (selalu tepat waktu)": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "pr_auc": 0.1614,
+      "roc_auc": 0.5
+    },
+    "Logistic Regression": {
+      "f1": 0.233,
+      "precision": 0.1715,
+      "recall": 0.3869,
+      "pr_auc": 0.2712,
+      "roc_auc": 0.5602
+    },
+    "Random Forest": {
+      "f1": 0.1603,
+      "precision": 0.193,
+      "recall": 0.145,
+      "pr_auc": 0.2482,
+      "roc_auc": 0.4885
+    }
+  },
+  "data_uji": {
+    "Baseline (selalu tepat waktu)": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "pr_auc": 0.1818,
+      "roc_auc": 0.5
+    },
+    "Logistic Regression": {
+      "f1": 0.2295,
+      "precision": 0.1489,
+      "recall": 0.5,
+      "pr_auc": 0.156,
+      "roc_auc": 0.3798
+    },
+    "Random Forest": {
+      "f1": 0.069,
+      "precision": 0.0667,
+      "recall": 0.0714,
+      "pr_auc": 0.1618,
+      "roc_auc": 0.3628
+    }
+  },
+  "fitur_penting": {
+    "kanal_promosi": 0.006,
+    "telat_sebelumnya": 0.0034,
+    "is_tagihan_pertama": 0.0031,
+    "bulan_sin": 0.002,
+    "rata2_selisih_sebelumnya": 0.0005
+  }
+}
