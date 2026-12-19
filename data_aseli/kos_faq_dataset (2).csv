@@ -1,0 +1,53 @@
+﻿id_fakta,jenis,kategori,pertanyaan,jawaban,sumber,tanggal,status
+F01,asli,kamar,Berapa jumlah kamar di kos?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F01,variasi,kamar,Total kamar di kos ini berapa?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F01,variasi,kamar,Kosnya punya berapa kamar?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F02,asli,kamar,Apa saja tipe kamar?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F02,variasi,kamar,Apakah ada beberapa pilihan tipe kamar?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F02,variasi,kamar,Apakah semua kamar sama?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F03,asli,tarif,Berapa tarif sewa per bulan?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,Harga kos sebulan berapa?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,"Kalau sewa 1 bulan saja, bayarnya berapa?",Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,Biaya sewa kamar per bulan berapa ya?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F04,asli,tarif,Apakah ada harga khusus sewa 3 bulan?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Kalau sewa 3 bulan jadi lebih murah?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Berapa harga per bulan untuk sewa 3 bulan?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Ada diskon kalau bayar 3 bulan sekaligus?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F05,asli,fasilitas,Fasilitas apa saja yang tersedia di kamar?,"AC, kasur double bed, TV Android, meja dan kursi, lemari pakaian, kamar mandi dalam.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Isi kamarnya apa saja?,"AC, kasur double bed, TV Android, meja dan kursi, lemari pakaian, kamar mandi dalam.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah kamar ber-AC?,"Ya, kamar dilengkapi AC.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Kasurnya ukuran apa?,Kasur double bed.,chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah ada TV di kamar?,"Ya, ada TV Android.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah disediakan meja dan kursi?,"Ya, tersedia meja dan kursi.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah ada lemari pakaian?,"Ya, tersedia lemari pakaian.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Kamar mandinya di dalam atau di luar?,Kamar mandi dalam.,chat pengelola,2026-11-27,terkonfirmasi
+F06,asli,fasilitas,Apakah ada WiFi?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F06,variasi,fasilitas,Kosnya ada internet?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F06,variasi,fasilitas,Berapa kecepatan WiFi di kos?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F07,asli,fasilitas,Apakah ada water heater?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F07,variasi,fasilitas,Bisa mandi air hangat pakai water heater?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F07,variasi,fasilitas,Kamar mandinya dilengkapi pemanas air?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F08,asli,fasilitas,Apakah ada CCTV?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F08,variasi,fasilitas,Apakah kos diawasi kamera?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F08,variasi,fasilitas,CCTV-nya aktif sepanjang hari?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F09,asli,fasilitas,Apakah ada parkir?,"Ya, parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F09,variasi,fasilitas,Bisa parkir motor di kos?,"Bisa, tersedia parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F09,variasi,fasilitas,"Kalau bawa mobil, ada tempat parkirnya?","Ada, tersedia parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F11,asli,aturan,Apakah akses ke kos 24 jam?,"Ya, akses 24 jam.",chat pengelola,2026-11-29,terkonfirmasi
+F11,variasi,aturan,Apakah penghuni bisa keluar masuk 24 jam?,"Ya, akses 24 jam.",chat pengelola,2026-11-29,terkonfirmasi
+F12,asli,aturan,Apakah ada jam malam?,"Ada, batas sampai pukul 22.00.",chat pengelola,2026-11-29,terkonfirmasi
+F12,variasi,aturan,Jam malamnya pukul berapa?,"Ada, batas sampai pukul 22.00.",chat pengelola,2026-11-29,terkonfirmasi
+F12,variasi,aturan,Apakah ada batas waktu malam di kos?,"Ada, batas sampai pukul 22.00.",chat pengelola,2026-11-29,terkonfirmasi
+F13,asli,aturan,Apakah tamu boleh menginap?,"Boleh, asal melapor kepada pengelola.",chat pengelola,2026-11-29,terkonfirmasi
+F13,variasi,aturan,Bolehkah teman menginap?,"Boleh, asal melapor kepada pengelola.",chat pengelola,2026-11-29,terkonfirmasi
+F13,variasi,aturan,Apa syaratnya kalau ada tamu menginap?,Tamu boleh menginap asal melapor kepada pengelola.,chat pengelola,2026-11-29,terkonfirmasi
+F14,asli,biaya,Bagaimana dengan listrik?,"Listrik memakai token terpisah, dibayar sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Apakah listrik memakai token?,"Listrik memakai token terpisah, dibayar sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Apakah biaya listrik sudah termasuk sewa?,"Tidak, listrik memakai token terpisah sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Siapa yang membayar listrik kamar?,"Masing-masing penghuni, memakai token sesuai pemakaian.",chat pengelola,2026-11-29,terkonfirmasi
+F15,asli,lokasi,Di mana lokasi kos?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Alamat kosnya di mana?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Kos ini ada di daerah mana?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Apakah kos berada di Jalan Kaliurang?,"Ya, di Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Kosnya masuk kecamatan apa?,"Kecamatan Ngaglik, Kabupaten Sleman.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Berapa kode pos alamat kos?,56483.,wawancara,2026-10-26,terkonfirmasi
